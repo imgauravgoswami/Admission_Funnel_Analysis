@@ -1,0 +1,6 @@
+channel,visits,leads,contacted,qualified,applied,paid,visit_to_lead_pct,lead_to_contacted_pct,contacted_to_qualified_pct,qualified_to_applied_pct,applied_to_paid_pct
+Google Ads,15602,828,532,268,141,54,5.3,64.3,50.4,52.6,38.3
+Meta Ads,46647,1429,933,257,136,47,3.1,65.3,27.5,52.9,34.6
+Organic,10598,544,345,166,76,19,5.1,63.4,48.1,45.8,25.0
+Referral,1843,237,153,85,42,17,12.9,64.6,55.6,49.4,40.5
+LinkedIn,4601,182,115,55,26,8,4.0,63.2,47.8,47.3,30.8

@@ -1,0 +1,6 @@
+campaign,channel,spend,leads,qualified,applied,paid,cost_per_lead,cost_per_qualified,cost_per_application,cost_per_payment,rank_by_cost_per_lead,rank_by_cost_per_qualified
+Google - Brand,Google Ads,302069,386,146,79,27,783.0,2069.0,3824.0,11188.0,1,1
+Meta - Lookalike,Meta Ads,717615,479,116,55,16,1498.0,6186.0,13048.0,44851.0,3,2
+Google - Generic,Google Ads,830559,442,122,62,27,1879.0,6808.0,13396.0,30761.0,4,3
+Meta - Broad,Meta Ads,1071678,950,141,81,31,1128.0,7601.0,13231.0,34570.0,2,4
+LinkedIn - Graduates,LinkedIn,602986,182,55,26,8,3313.0,10963.0,23192.0,75373.0,5,5
